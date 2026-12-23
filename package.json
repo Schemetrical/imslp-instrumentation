@@ -1,0 +1,38 @@
+{
+  "name": "imslp-instrumentation",
+  "version": "0.1.0",
+  "description": "Reads the instrumentation and language codes in IMSLP’s tags, so “cl 2vn va vc” is “clarinet, 2 violins, viola and cello”.",
+  "keywords": [
+    "imslp",
+    "instrumentation",
+    "instruments",
+    "classical-music",
+    "sheet-music"
+  ],
+  "license": "MIT AND CC-BY-SA-4.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Schemetrical/imslp-instrumentation.git"
+  },
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    },
+    "./data.json": "./dist/data.json"
+  },
+  "files": [
+    "dist",
+    "LICENSE-DATA.md"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "test": "node --test",
+    "prepack": "npm test && npm run build"
+  },
+  "devDependencies": {
+    "typescript": "^6.0.2"
+  }
+}
